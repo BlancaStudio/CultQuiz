@@ -1,0 +1,1082 @@
+[
+  {
+    "id": 1,
+    "rubro": "MENTE",
+    "pregunta": "¿Presenta ansiedad, nerviosismo o preocupación excesiva?",
+    "personalidades": {
+      "psora": "Preocupación por el futuro, miedo al fracaso",
+      "psycosis": "Ansiedad obsesiva, pensamientos repetitivos",
+      "syphilis": "Ansiedad oscura, desesperanza, ideas negativas",
+      "tuberculinum": "Inquietud mental, ansiedad con deseo de cambio",
+      "carcinocinum": "Ansiedad anticipatoria, miedo a decepcionar"
+    }
+  },
+  {
+    "id": 2,
+    "rubro": "MENTE",
+    "pregunta": "¿Siente depresión, tristeza o desánimo frecuente?",
+    "personalidades": {
+      "psora": "Melancolía, ánimo bajo crónico",
+      "psycosis": "Estado emocional fijo, poca expresión",
+      "syphilis": "Desesperanza total, pensamientos destructivos",
+      "tuberculinum": "Alternancia de tristeza y euforia, nostalgia",
+      "carcinocinum": "Depresión por autoexigencia, frustración"
+    }
+  },
+  {
+    "id": 3,
+    "rubro": "MENTE",
+    "pregunta": "¿Experimenta irritabilidad o mal genio sin causa aparente?",
+    "personalidades": {
+      "psora": "Irritabilidad lenta, mal humor sordo",
+      "psycosis": "Irritabilidad por control y rigidez",
+      "syphilis": "Ira con tendencia destructiva",
+      "tuberculinum": "Ira súbita, impaciencia extrema",
+      "carcinocinum": "Irritabilidad interna retenida, estalla por saturación"
+    }
+  },
+  {
+    "id": 4,
+    "rubro": "MENTE",
+    "pregunta": "¿Tiene miedo o temor específico que le limite en la vida diaria?",
+    "personalidades": {
+      "psora": "Miedo a pobreza/enfermedad",
+      "psycosis": "Miedo a perder control, espacios cerrados",
+      "syphilis": "Miedo intenso a la muerte o irreversible",
+      "tuberculinum": "Miedo a encierro/cambios bruscos",
+      "carcinocinum": "Miedo intenso a enfermar, cáncer o muerte cercana"
+    }
+  },
+  {
+    "id": 5,
+    "rubro": "MENTE",
+    "pregunta": "¿Presenta dificultad para concentrarse o pérdida de memoria?",
+    "personalidades": {
+      "psora": "Olvidos frecuentes, distracción",
+      "psycosis": "Fijación en detalles, dificultad para cambiar foco",
+      "syphilis": "Confusión mental, pérdida progresiva",
+      "tuberculinum": "Dispersión mental, ideas múltiples",
+      "carcinocinum": "Bloqueo mental por sobrecarga de perfeccionismo"
+    }
+  },
+  {
+    "id": 6,
+    "rubro": "MENTE",
+    "pregunta": "¿Siente apatía, desinterés o falta de motivación?",
+    "personalidades": {
+      "psora": "Postergación crónica, falta de iniciativa",
+      "psycosis": "Inercia mental fija, resistencia total al cambio",
+      "syphilis": "Desesperanza completa, \"nada vale la pena\"",
+      "tuberculinum": "Aburrimiento rápido, necesidad de estímulos nuevos",
+      "carcinocinum": "Agotamiento emocional por autoexigencia, burnout"
+    }
+  },
+  {
+    "id": 7,
+    "rubro": "MENTE",
+    "pregunta": "¿Experimenta cambios bruscos de humor o emociones?",
+    "personalidades": {
+      "psora": "Humor variable según circunstancias, cambios lentos",
+      "psycosis": "Humor estable fijado en un polo (alegre O triste)",
+      "syphilis": "Alternancia extrema entre euforia y depresión",
+      "tuberculinum": "Cambios rápidos e impredecibles, inestabilidad",
+      "carcinocinum": "Cambios por sobrecarga, máscara social constante"
+    }
+  },
+  {
+    "id": 8,
+    "rubro": "MENTE",
+    "pregunta": "¿Siente inseguridad, baja autoestima o falta de confianza?",
+    "personalidades": {
+      "psora": "Sentimiento de inferioridad, timidez social",
+      "psycosis": "Inseguridad oculta con apariencia rígida",
+      "syphilis": "Autodesprecio, sentimiento de ser indigno",
+      "tuberculinum": "Inseguridad compensada con búsqueda de aventura",
+      "carcinocinum": "Inseguridad profunda, necesidad de aprobación"
+    }
+  },
+  {
+    "id": 9,
+    "rubro": "MENTE",
+    "pregunta": "¿Cómo maneja el estrés y la presión?",
+    "personalidades": {
+      "psora": "Se agobia lentamente, acumula tensión",
+      "psycosis": "Se bloquea mentalmente, rigidez extrema",
+      "syphilis": "Reacciones destructivas violentas, explosión",
+      "tuberculinum": "Inquietud extrema, necesidad de escapar",
+      "carcinocinum": "Colapso por sobrecarga, parálisis emocional"
+    }
+  },
+  {
+    "id": 10,
+    "rubro": "MENTE",
+    "pregunta": "¿Cómo son sus relaciones sociales?",
+    "personalidades": {
+      "psora": "Tendencia al aislamiento, timidez, superficiales",
+      "psycosis": "Relaciones rígidas, dificultad para cambiar opinión",
+      "syphilis": "Relaciones tormentosas, tendencia a confrontación",
+      "tuberculinum": "Relaciones cambiantes, búsqueda de novedad",
+      "carcinocinum": "Hiperadaptación social, sacrificio propio"
+    }
+  },
+  {
+    "id": 11,
+    "rubro": "MENTE",
+    "pregunta": "¿Cómo reacciona ante cambios o imprevistos?",
+    "personalidades": {
+      "psora": "Resistencia pasiva, prefiere rutina conocida",
+      "psycosis": "Resistencia activa, intenta controlar todo",
+      "syphilis": "Reacción destructiva, crisis emocional intensa",
+      "tuberculinum": "Adaptación rápida, búsqueda activa de cambio",
+      "carcinocinum": "Ansiedad extrema, necesidad de anticiparlo todo"
+    }
+  },
+  {
+    "id": 12,
+    "rubro": "MENTE",
+    "pregunta": "¿Experimenta culpa o remordimiento frecuente?",
+    "personalidades": {
+      "psora": "Culpa crónica por todo, sentimiento de no merecer",
+      "psycosis": "Culpa rígida fija en temas específicos",
+      "syphilis": "Culpa destructiva que lleva a autopunición",
+      "tuberculinum": "Culpa variable, se olvida rápidamente",
+      "carcinocinum": "Culpa extrema por no cumplir expectativas"
+    }
+  },
+  {
+    "id": 13,
+    "rubro": "MENTE",
+    "pregunta": "¿Cómo maneja las responsabilidades?",
+    "personalidades": {
+      "psora": "Se siente abrumado, postergación frecuente",
+      "psycosis": "Hiperresponsabilidad obsesiva en temas específicos",
+      "syphilis": "Negligencia extrema o hiperresponsabilidad destructiva",
+      "tuberculinum": "Responsabilidad variable, dificultad para comprometerse",
+      "carcinocinum": "Carga excesiva de responsabilidad, no delega"
+    }
+  },
+  {
+    "id": 14,
+    "rubro": "MENTE",
+    "pregunta": "¿Cómo es su nivel de confianza en otros?",
+    "personalidades": {
+      "psora": "Desconfianza crónica, miedo a ser traicionado",
+      "psycosis": "Confianza rígida solo en personas específicas",
+      "syphilis": "Desconfianza total, paranoia, aislamiento",
+      "tuberculinum": "Confianza variable, relaciones superficiales múltiples",
+      "carcinocinum": "Necesidad de agradar, da más de lo que recibe"
+    }
+  },
+  {
+    "id": 15,
+    "rubro": "MENTE",
+    "pregunta": "¿Cómo procesa eventos traumáticos o difíciles?",
+    "personalidades": {
+      "psora": "Rumia constante, no puede olvidar",
+      "psycosis": "Queda fijado en trauma, pensamiento repetitivo",
+      "syphilis": "Pensamientos destructivos recurrentes sobre trauma",
+      "tuberculinum": "Intenta escapar del trauma con cambios constantes",
+      "carcinocinum": "Asume toda la culpa, autorreproche extremo"
+    }
+  },
+  {
+    "id": 16,
+    "rubro": "SUEÑO",
+    "pregunta": "¿Cómo es la calidad de su sueño?",
+    "personalidades": {
+      "psora": "Sueño ligero, poco reparador, cansancio al despertar",
+      "psycosis": "Sueño pesado pero entrecortado, despertares frecuentes",
+      "syphilis": "Insomnio profundo nocturno, vigilia 2-3am",
+      "tuberculinum": "Sueño inquieto, sudoración nocturna profusa",
+      "carcinocinum": "Insomnio por preocupación, despertar 3-4am"
+    }
+  },
+  {
+    "id": 17,
+    "rubro": "SUEÑO",
+    "pregunta": "¿Tiene dificultad para conciliar el sueño?",
+    "personalidades": {
+      "psora": "Pensamientos repetitivos sobre el día, tarda >1 hora",
+      "psycosis": "Necesidad de rituales antes de dormir, ansiedad si no",
+      "syphilis": "Agitación nocturna creciente, inquietud física",
+      "tuberculinum": "Necesidad de aire fresco, ventanas abiertas",
+      "carcinocinum": "Anticipación ansiosa del día siguiente, checklist mental"
+    }
+  },
+  {
+    "id": 18,
+    "rubro": "SUEÑO",
+    "pregunta": "¿Se despierta en horarios específicos de la noche?",
+    "personalidades": {
+      "psora": "Despertar temprano 4-5am, no vuelve a dormir",
+      "psycosis": "Despertares múltiples sin horario específico",
+      "syphilis": "Despertar 2-3am con angustia intensa",
+      "tuberculinum": "Horarios variables, patrón irregular",
+      "carcinocinum": "Despertar 3-4am con preocupaciones"
+    }
+  },
+  {
+    "id": 19,
+    "rubro": "SUEÑO",
+    "pregunta": "¿Qué tipo de sueños o pesadillas tiene?",
+    "personalidades": {
+      "psora": "Sueños de fracaso, persecución, caídas",
+      "psycosis": "Sueños repetitivos obsesivos del mismo tema",
+      "syphilis": "Pesadillas violentas, muerte, destrucción",
+      "tuberculinum": "Sueños de viajes, aventuras, cambios",
+      "carcinocinum": "Sueños de enfermedad, muerte de seres queridos"
+    }
+  },
+  {
+    "id": 20,
+    "rubro": "SUEÑO",
+    "pregunta": "¿Cómo se siente al despertar?",
+    "personalidades": {
+      "psora": "Cansancio extremo, dificultad para levantarse",
+      "psycosis": "Confusión mental, lentitud al despertar",
+      "syphilis": "Agotamiento nocturno, mejoría hacia mediodía",
+      "tuberculinum": "Despertar súbito, energía inmediata o fatiga extrema",
+      "carcinocinum": "Ansiedad inmediata al despertar, checklist mental"
+    }
+  },
+  {
+    "id": 21,
+    "rubro": "SUEÑO",
+    "pregunta": "¿Presenta sudoración nocturna?",
+    "personalidades": {
+      "psora": "Sudoración leve ocasional",
+      "psycosis": "Sudoración profusa en zonas específicas",
+      "syphilis": "Sudores nocturnos fétidos intensos",
+      "tuberculinum": "Sudoración nocturna profusa característica",
+      "carcinocinum": "Sudoración por ansiedad, oleadas de calor"
+    }
+  },
+  {
+    "id": 22,
+    "rubro": "SUEÑO",
+    "pregunta": "¿Qué posición prefiere para dormir?",
+    "personalidades": {
+      "psora": "Cualquier posición pero con dificultad para comodidad",
+      "psycosis": "Posición específica rígida, no puede cambiar",
+      "syphilis": "Inquietud nocturna, cambio constante de posición",
+      "tuberculinum": "Necesidad de estar destapado, aire fresco",
+      "carcinocinum": "Posición fetal, necesidad de seguridad"
+    }
+  },
+  {
+    "id": 23,
+    "rubro": "SUEÑO",
+    "pregunta": "¿Presenta somnolencia diurna?",
+    "personalidades": {
+      "psora": "Somnolencia constante post-comida",
+      "psycosis": "Pesadez diurna, sensación de aturdimiento",
+      "syphilis": "Somnolencia extrema vespertina",
+      "tuberculinum": "Energía variable, necesidad de siestas breves",
+      "carcinocinum": "Fatiga mental extrema, microsueños"
+    }
+  },
+  {
+    "id": 24,
+    "rubro": "DIGESTIVO",
+    "pregunta": "¿Cómo es su apetito?",
+    "personalidades": {
+      "psora": "Apetito escaso, desinterés por comida",
+      "psycosis": "Apetito aumentado, deseos obsesivos de alimentos",
+      "syphilis": "Pérdida total de apetito, aversión a comida",
+      "tuberculinum": "Apetito voraz variable, deseos cambiantes",
+      "carcinocinum": "Apetito alterado por ansiedad, comer emocional"
+    }
+  },
+  {
+    "id": 25,
+    "rubro": "DIGESTIVO",
+    "pregunta": "¿Qué sensaciones tiene después de comer?",
+    "personalidades": {
+      "psora": "Pesadez prolongada, distensión abdominal crónica",
+      "psycosis": "Sensación de bloqueo, plenitud extrema",
+      "syphilis": "Náusea intensa post-comida, rechazo",
+      "tuberculinum": "Digestión variable, a veces excelente, a veces pésima",
+      "carcinocinum": "Múltiples intolerancias, reacciones impredecibles"
+    }
+  },
+  {
+    "id": 26,
+    "rubro": "DIGESTIVO",
+    "pregunta": "¿Presenta náuseas o vómitos?",
+    "personalidades": {
+      "psora": "Náusea matutina crónica, mejora después de comer",
+      "psycosis": "Náusea por alimentos específicos, fija",
+      "syphilis": "Náusea nocturna violenta, vómitos",
+      "tuberculinum": "Náusea variable, sensibilidad extrema a olores",
+      "carcinocinum": "Náusea por ansiedad, anticipación"
+    }
+  },
+  {
+    "id": 27,
+    "rubro": "DIGESTIVO",
+    "pregunta": "¿Cómo es su tránsito intestinal?",
+    "personalidades": {
+      "psora": "Estreñimiento crónico predominante",
+      "psycosis": "Estreñimiento obstinado, heces duras",
+      "syphilis": "Alternancia impredecible, diarrea nocturna",
+      "tuberculinum": "Alternancia frecuente entre extremos",
+      "carcinocinum": "Síndrome intestino irritable, cambios por estrés"
+    }
+  },
+  {
+    "id": 28,
+    "rubro": "DIGESTIVO",
+    "pregunta": "¿Presenta gases o distensión abdominal?",
+    "personalidades": {
+      "psora": "Distensión crónica, gases persistentes",
+      "psycosis": "Distensión extrema, sensación de explosión",
+      "syphilis": "Dolor cólico violento nocturno",
+      "tuberculinum": "Distensión variable, alternante",
+      "carcinocinum": "Distensión por tensión emocional"
+    }
+  },
+  {
+    "id": 29,
+    "rubro": "DIGESTIVO",
+    "pregunta": "¿Qué tipo de sed presenta?",
+    "personalidades": {
+      "psora": "Sed escasa, poca necesidad de líquidos",
+      "psycosis": "Sed intensa por bebidas específicas",
+      "syphilis": "Sed nocturna intensa",
+      "tuberculinum": "Sed variable, deseo de bebidas frías",
+      "carcinocinum": "Sed por ansiedad, boca seca"
+    }
+  },
+  {
+    "id": 30,
+    "rubro": "DIGESTIVO",
+    "pregunta": "¿Qué deseos alimentarios tiene?",
+    "personalidades": {
+      "psora": "Deseos de dulces, harinas, carbohidratos",
+      "psycosis": "Deseos obsesivos de alimentos específicos",
+      "syphilis": "Deseo de alcohol, estimulantes",
+      "tuberculinum": "Deseos cambiantes, leche fría, sal",
+      "carcinocinum": "Deseo de chocolate, dulces por ansiedad"
+    }
+  },
+  {
+    "id": 31,
+    "rubro": "DIGESTIVO",
+    "pregunta": "¿Qué aversiones alimentarias presenta?",
+    "personalidades": {
+      "psora": "Aversión a grasas, alimentos pesados",
+      "psycosis": "Aversión fija a alimentos específicos",
+      "syphilis": "Aversión generalizada, náusea constante",
+      "tuberculinum": "Aversiones cambiantes múltiples",
+      "carcinocinum": "Múltiples intolerancias, sensibilidad extrema"
+    }
+  },
+  {
+    "id": 32,
+    "rubro": "DIGESTIVO",
+    "pregunta": "¿Presenta acidez o reflujo?",
+    "personalidades": {
+      "psora": "Acidez crónica, ardor persistente",
+      "psycosis": "Acidez por alimentos específicos",
+      "syphilis": "Acidez nocturna intensa",
+      "tuberculinum": "Acidez variable",
+      "carcinocinum": "Acidez por estrés y ansiedad"
+    }
+  },
+  {
+    "id": 33,
+    "rubro": "DIGESTIVO",
+    "pregunta": "¿Cómo es la digestión en general?",
+    "personalidades": {
+      "psora": "Digestión lenta, pesadez prolongada",
+      "psycosis": "Digestión lenta con sensación de bloqueo",
+      "syphilis": "Digestión dolorosa, náusea persistente",
+      "tuberculinum": "Digestión muy variable e impredecible",
+      "carcinocinum": "Digestión alterada por emociones y estrés"
+    }
+  },
+  {
+    "id": 34,
+    "rubro": "PIEL",
+    "pregunta": "¿Cómo es el tipo de piel en general?",
+    "personalidades": {
+      "psora": "Piel seca, áspera, descamación crónica",
+      "psycosis": "Piel grasa, sudoración excesiva, congestión",
+      "syphilis": "Piel irregular, úlceras, costras",
+      "tuberculinum": "Piel alternante seca/grasa, variable",
+      "carcinocinum": "Piel hipersensible, reactiva a todo"
+    }
+  },
+  {
+    "id": 35,
+    "rubro": "PIEL",
+    "pregunta": "¿Presenta erupciones cutáneas?",
+    "personalidades": {
+      "psora": "Erupciones crónicas recurrentes, eczema",
+      "psycosis": "Verrugas, tumores cutáneos, quistes",
+      "syphilis": "Úlceras, lesiones destructivas",
+      "tuberculinum": "Erupciones variables, cambiantes de localización",
+      "carcinocinum": "Erupciones por estrés, sensibilidad emocional"
+    }
+  },
+  {
+    "id": 36,
+    "rubro": "PIEL",
+    "pregunta": "¿Cómo es la picazón (prurito)?",
+    "personalidades": {
+      "psora": "Prurito intenso que alivia al rascarse, empeora noche",
+      "psycosis": "Prurito sin alivio al rascar, obsesión con rascarse",
+      "syphilis": "Prurito nocturno violento, sangrado al rascar",
+      "tuberculinum": "Prurito variable, errático, cambiante",
+      "carcinocinum": "Prurito por nerviosismo, ansiedad, peor con estrés"
+    }
+  },
+  {
+    "id": 37,
+    "rubro": "PIEL",
+    "pregunta": "¿Qué desencadena las reacciones cutáneas?",
+    "personalidades": {
+      "psora": "Cambios climáticos, humedad, supresión de erupciones",
+      "psycosis": "Alimentos específicos, retención de toxinas",
+      "syphilis": "Empeoramiento nocturno, contacto sexual",
+      "tuberculinum": "Cambios constantes, clima frío húmedo",
+      "carcinocinum": "Estrés emocional, ansiedad, presión social"
+    }
+  },
+  {
+    "id": 38,
+    "rubro": "PIEL",
+    "pregunta": "¿Cómo cicatrizan las heridas?",
+    "personalidades": {
+      "psora": "Cicatrización lenta pero completa",
+      "psycosis": "Cicatrices queloides, hipertróficas",
+      "syphilis": "Cicatrización muy lenta, úlceras crónicas",
+      "tuberculinum": "Cicatrización variable, impredecible",
+      "carcinocinum": "Cicatrización alterada por estrés"
+    }
+  },
+  {
+    "id": 39,
+    "rubro": "PIEL",
+    "pregunta": "¿Presenta sudoración cutánea?",
+    "personalidades": {
+      "psora": "Sudoración escasa, piel seca",
+      "psycosis": "Sudoración profusa localizada",
+      "syphilis": "Sudoración nocturna fétida",
+      "tuberculinum": "Sudoración profusa generalizada, día y noche",
+      "carcinocinum": "Sudoración por ansiedad, oleadas de calor"
+    }
+  },
+  {
+    "id": 40,
+    "rubro": "PIEL",
+    "pregunta": "¿Qué color tiene la piel predominantemente?",
+    "personalidades": {
+      "psora": "Piel opaca, grisácea, sin brillo",
+      "psycosis": "Piel rojiza, congestión visible",
+      "syphilis": "Piel irregular, manchas, decoloración",
+      "tuberculinum": "Piel pálida, traslúcida",
+      "carcinocinum": "Piel sensible con cambios de color por emociones"
+    }
+  },
+  {
+    "id": 41,
+    "rubro": "PIEL",
+    "pregunta": "¿Presenta acné u otras lesiones?",
+    "personalidades": {
+      "psora": "Acné crónico recurrente",
+      "psycosis": "Acné quístico, nódulos profundos",
+      "syphilis": "Lesiones ulcerativas, destructivas",
+      "tuberculinum": "Acné variable, brotes intermitentes",
+      "carcinocinum": "Acné por estrés, relacionado con emociones"
+    }
+  },
+  {
+    "id": 42,
+    "rubro": "LOCOMOTOR",
+    "pregunta": "¿Presenta dolores musculares o calambres?",
+    "personalidades": {
+      "psora": "Dolor sordo crónico, rigidez matutina",
+      "psycosis": "Rigidez extrema, contracturas",
+      "syphilis": "Dolores óseos nocturnos penetrantes",
+      "tuberculinum": "Dolores erráticos, cambiantes",
+      "carcinocinum": "Dolor por tensión, sobreesfuerzo"
+    }
+  },
+  {
+    "id": 43,
+    "rubro": "LOCOMOTOR",
+    "pregunta": "¿Presenta dolores articulares o rigidez?",
+    "personalidades": {
+      "psora": "Rigidez articular crónica progresiva",
+      "psycosis": "Hinchazón articular, deformación",
+      "syphilis": "Dolor nocturno profundo en huesos",
+      "tuberculinum": "Dolores migratorios, cambiantes",
+      "carcinocinum": "Dolor articular por tensión extrema"
+    }
+  },
+  {
+    "id": 44,
+    "rubro": "LOCOMOTOR",
+    "pregunta": "¿Experimenta debilidad, temblor o parálisis?",
+    "personalidades": {
+      "psora": "Debilidad muscular progresiva",
+      "psycosis": "Rigidez paralizante, lentitud",
+      "syphilis": "Temblor nocturno, parálisis progresiva",
+      "tuberculinum": "Debilidad alternante, variable",
+      "carcinocinum": "Temblor por ansiedad extrema"
+    }
+  },
+  {
+    "id": 45,
+    "rubro": "LOCOMOTOR",
+    "pregunta": "¿Cómo reaccionan sus dolores al movimiento o reposo?",
+    "personalidades": {
+      "psora": "Mejora con movimiento lento, empeora reposo",
+      "psycosis": "Mejora con calor y reposo",
+      "syphilis": "Empeora de noche en reposo",
+      "tuberculinum": "Necesidad de movimiento constante",
+      "carcinocinum": "Empeora con tensión mantenida"
+    }
+  },
+  {
+    "id": 46,
+    "rubro": "LOCOMOTOR",
+    "pregunta": "¿Presenta hinchazón o inflamación articular?",
+    "personalidades": {
+      "psora": "Hinchazón leve crónica",
+      "psycosis": "Hinchazón marcada, edema",
+      "syphilis": "Inflamación nocturna dolorosa",
+      "tuberculinum": "Hinchazón variable, alternante",
+      "carcinocinum": "Hinchazón por retención, estrés"
+    }
+  },
+  {
+    "id": 47,
+    "rubro": "LOCOMOTOR",
+    "pregunta": "¿Cómo es la rigidez (matutina, vespertina)?",
+    "personalidades": {
+      "psora": "Rigidez matutina prolongada",
+      "psycosis": "Rigidez constante todo el día",
+      "syphilis": "Rigidez nocturna intensa",
+      "tuberculinum": "Rigidez variable según actividad",
+      "carcinocinum": "Rigidez por tensión emocional"
+    }
+  },
+  {
+    "id": 48,
+    "rubro": "LOCOMOTOR",
+    "pregunta": "¿Presenta dolor de espalda o cuello?",
+    "personalidades": {
+      "psora": "Dolor crónico de espalda, fatiga postural",
+      "psycosis": "Dolor por contractura fija",
+      "syphilis": "Dolor nocturno penetrante en columna",
+      "tuberculinum": "Dolor errático variable",
+      "carcinocinum": "Dolor por tensión y sobrecarga"
+    }
+  },
+  {
+    "id": 49,
+    "rubro": "LOCOMOTOR",
+    "pregunta": "¿Cómo afectan el clima o la humedad a sus dolores?",
+    "personalidades": {
+      "psora": "Empeora con humedad y tiempo nublado",
+      "psycosis": "Empeora marcadamente con humedad",
+      "syphilis": "Empeora de noche independiente del clima",
+      "tuberculinum": "Mejora en clima seco de montaña",
+      "carcinocinum": "Hipersensibilidad a cambios atmosféricos"
+    }
+  },
+  {
+    "id": 50,
+    "rubro": "GENITAL-URINARIO",
+    "pregunta": "¿Presenta alteraciones menstruales? (si aplica)",
+    "personalidades": {
+      "psora": "Ciclos irregulares, flujo escaso",
+      "psycosis": "Retención, coágulos, congestión premenstrual",
+      "syphilis": "Dolor menstrual nocturno intenso",
+      "tuberculinum": "Ciclos variables, irregularidad extrema",
+      "carcinocinum": "Síndrome premenstrual severo, tensión extrema"
+    }
+  },
+  {
+    "id": 51,
+    "rubro": "GENITAL-URINARIO",
+    "pregunta": "¿Cómo es el deseo sexual?",
+    "personalidades": {
+      "psora": "Disminución libido, falta de interés",
+      "psycosis": "Obsesión sexual o aversión completa",
+      "syphilis": "Impulsos destructivos, perversión",
+      "tuberculinum": "Deseo variable, impulsividad",
+      "carcinocinum": "Bloqueo por perfeccionismo, miedo"
+    }
+  },
+  {
+    "id": 52,
+    "rubro": "GENITAL-URINARIO",
+    "pregunta": "¿Presenta flujo vaginal anormal? (si aplica)",
+    "personalidades": {
+      "psora": "Flujo crónico persistente",
+      "psycosis": "Flujo espeso, abundante",
+      "syphilis": "Flujo maloliente, irritante",
+      "tuberculinum": "Flujo variable, alternante",
+      "carcinocinum": "Flujo por estrés, tensión"
+    }
+  },
+  {
+    "id": 53,
+    "rubro": "GENITAL-URINARIO",
+    "pregunta": "¿Presenta problemas al orinar?",
+    "personalidades": {
+      "psora": "Micción débil, incompleta",
+      "psycosis": "Retención urinaria, dificultad para iniciar",
+      "syphilis": "Micción dolorosa nocturna",
+      "tuberculinum": "Urgencia variable, incontinencia",
+      "carcinocinum": "Tensión que dificulta micción"
+    }
+  },
+  {
+    "id": 54,
+    "rubro": "GENITAL-URINARIO",
+    "pregunta": "¿Cómo es la frecuencia urinaria?",
+    "personalidades": {
+      "psora": "Frecuencia disminuida",
+      "psycosis": "Retención, micción infrecuente",
+      "syphilis": "Frecuencia nocturna aumentada",
+      "tuberculinum": "Frecuencia variable, urgencia súbita",
+      "carcinocinum": "Frecuencia aumentada por ansiedad"
+    }
+  },
+  {
+    "id": 55,
+    "rubro": "GENITAL-URINARIO",
+    "pregunta": "¿Presenta dolor o ardor al orinar?",
+    "personalidades": {
+      "psora": "Ardor crónico leve",
+      "psycosis": "Dolor por retención",
+      "syphilis": "Ardor intenso nocturno",
+      "tuberculinum": "Ardor variable",
+      "carcinocinum": "Ardor por tensión"
+    }
+  },
+  {
+    "id": 56,
+    "rubro": "GENITAL-URINARIO",
+    "pregunta": "¿Qué color u olor tiene la orina?",
+    "personalidades": {
+      "psora": "Orina clara, inodora",
+      "psycosis": "Orina concentrada, oscura",
+      "syphilis": "Orina con olor fuerte, fétido",
+      "tuberculinum": "Orina variable en color",
+      "carcinocinum": "Orina normal pero con análisis alterados"
+    }
+  },
+  {
+    "id": 57,
+    "rubro": "RESPIRATORIO",
+    "pregunta": "¿Cómo es la tos?",
+    "personalidades": {
+      "psora": "Tos seca persistente crónica",
+      "psycosis": "Tos con expectoración espesa difícil expulsar",
+      "syphilis": "Tos nocturna violenta, espasmódica",
+      "tuberculinum": "Tos crónica con sudoración y fiebre vespertina",
+      "carcinocinum": "Tos por irritación, sensibilidad respiratoria"
+    }
+  },
+  {
+    "id": 58,
+    "rubro": "RESPIRATORIO",
+    "pregunta": "¿Presenta dificultad para respirar?",
+    "personalidades": {
+      "psora": "Disnea por esfuerzo mínimo",
+      "psycosis": "Sensación de opresión torácica constante",
+      "syphilis": "Disnea nocturna, sensación de asfixia",
+      "tuberculinum": "Necesidad constante de aire fresco, ventanas abiertas",
+      "carcinocinum": "Disnea por ansiedad, crisis de pánico"
+    }
+  },
+  {
+    "id": 59,
+    "rubro": "RESPIRATORIO",
+    "pregunta": "¿Cómo es la congestión nasal?",
+    "personalidades": {
+      "psora": "Congestión crónica constante",
+      "psycosis": "Obstrucción nasal persistente, pólipos",
+      "syphilis": "Secreción nasal maloliente, costras",
+      "tuberculinum": "Congestión alternante, coriza frecuente",
+      "carcinocinum": "Hipersensibilidad a olores, alergias múltiples"
+    }
+  },
+  {
+    "id": 60,
+    "rubro": "RESPIRATORIO",
+    "pregunta": "¿Presenta dolor o irritación de garganta?",
+    "personalidades": {
+      "psora": "Garganta seca crónica, ronquera",
+      "psycosis": "Sensación de algo atorado, dificultad para tragar",
+      "syphilis": "Dolor nocturno intenso, ulceración",
+      "tuberculinum": "Irritación variable, ronquera frecuente",
+      "carcinocinum": "Tensión en garganta por estrés, nudo"
+    }
+  },
+  {
+    "id": 61,
+    "rubro": "RESPIRATORIO",
+    "pregunta": "¿Cómo reacciona al aire o cambios climáticos?",
+    "personalidades": {
+      "psora": "Sensibilidad al frío, empeora en invierno",
+      "psycosis": "Empeora con humedad, necesita clima seco",
+      "syphilis": "Empeora de noche independiente del clima",
+      "tuberculinum": "Mejora en montaña o mar, necesita cambios",
+      "carcinocinum": "Hipersensibilidad a cambios atmosféricos"
+    }
+  },
+  {
+    "id": 62,
+    "rubro": "RESPIRATORIO",
+    "pregunta": "¿Presenta asma o bronquitis?",
+    "personalidades": {
+      "psora": "Bronquitis crónica recurrente",
+      "psycosis": "Asma con constricción, opresión",
+      "syphilis": "Crisis asmáticas nocturnas severas",
+      "tuberculinum": "Bronquitis con sudoración, fiebre",
+      "carcinocinum": "Asma por ansiedad, componente emocional fuerte"
+    }
+  },
+  {
+    "id": 63,
+    "rubro": "CIRCULACIÓN",
+    "pregunta": "¿Presenta palpitaciones?",
+    "personalidades": {
+      "psora": "Palpitaciones por esfuerzo mínimo",
+      "psycosis": "Palpitaciones con congestión, opresión",
+      "syphilis": "Palpitaciones nocturnas violentas",
+      "tuberculinum": "Palpitaciones frecuentes, irregulares",
+      "carcinocinum": "Palpitaciones por ansiedad, anticipación"
+    }
+  },
+  {
+    "id": 64,
+    "rubro": "CIRCULACIÓN",
+    "pregunta": "¿Experimenta mareos o desvanecimientos?",
+    "personalidades": {
+      "psora": "Mareo al levantarse, hipotensión",
+      "psycosis": "Sensación de pesadez, lentitud",
+      "syphilis": "Desvanecimiento nocturno súbito",
+      "tuberculinum": "Mareo con movimiento, viajes",
+      "carcinocinum": "Desmayo por estrés extremo"
+    }
+  },
+  {
+    "id": 65,
+    "rubro": "CIRCULACIÓN",
+    "pregunta": "¿Presenta presión en el pecho u opresión?",
+    "personalidades": {
+      "psora": "Opresión leve crónica, suspiros",
+      "psycosis": "Constricción intensa, sensación de banda",
+      "syphilis": "Dolor torácico nocturno penetrante",
+      "tuberculinum": "Opresión variable, necesidad aire",
+      "carcinocinum": "Opresión por ansiedad, angustia"
+    }
+  },
+  {
+    "id": 66,
+    "rubro": "CIRCULACIÓN",
+    "pregunta": "¿Cómo es su presión arterial?",
+    "personalidades": {
+      "psora": "Tendencia a hipotensión",
+      "psycosis": "Tendencia a hipertensión",
+      "syphilis": "Variaciones extremas",
+      "tuberculinum": "Presión arterial variable",
+      "carcinocinum": "Hipertensión por estrés"
+    }
+  },
+  {
+    "id": 67,
+    "rubro": "CIRCULACIÓN",
+    "pregunta": "¿Presenta várices o problemas venosos?",
+    "personalidades": {
+      "psora": "Várices leves crónicas",
+      "psycosis": "Congestión venosa marcada",
+      "syphilis": "Úlceras varicosas",
+      "tuberculinum": "Várices con cambios de temperatura",
+      "carcinocinum": "Tendencia a várices por tensión"
+    }
+  },
+  {
+    "id": 68,
+    "rubro": "CIRCULACIÓN",
+    "pregunta": "¿Presenta manos o pies fríos?",
+    "personalidades": {
+      "psora": "Extremidades frías crónicas",
+      "psycosis": "Manos y pies congestionados",
+      "syphilis": "Frialdad nocturna extrema",
+      "tuberculinum": "Alternancia calor-frío en extremidades",
+      "carcinocinum": "Manos frías por ansiedad"
+    }
+  },
+  {
+    "id": 69,
+    "rubro": "CABEZA/SENSORIAL",
+    "pregunta": "¿Presenta dolores de cabeza? ¿Dónde y qué tipo?",
+    "personalidades": {
+      "psora": "Cefalea sorda frontal, presión",
+      "psycosis": "Cefalea por congestión, presión interna",
+      "syphilis": "Cefalea nocturna perforante, dolor óseo",
+      "tuberculinum": "Cefalea alternante, variable de localización",
+      "carcinocinum": "Cefalea por tensión, estrés, perfeccionismo"
+    }
+  },
+  {
+    "id": 70,
+    "rubro": "CABEZA/SENSORIAL",
+    "pregunta": "¿Experimenta vértigo o mareos?",
+    "personalidades": {
+      "psora": "Mareo leve al levantarse, inestabilidad crónica",
+      "psycosis": "Sensación de giro, congestión cefálica",
+      "syphilis": "Vértigo nocturno, sensación de caída",
+      "tuberculinum": "Vértigo con movimiento, viajes, cambios",
+      "carcinocinum": "Mareo por ansiedad, tensión extrema"
+    }
+  },
+  {
+    "id": 71,
+    "rubro": "CABEZA/SENSORIAL",
+    "pregunta": "¿Presenta problemas de visión?",
+    "personalidades": {
+      "psora": "Visión borrosa crónica",
+      "psycosis": "Visión fija, dificultad para enfocar",
+      "syphilis": "Visión nocturna muy alterada",
+      "tuberculinum": "Visión variable, fotofobia",
+      "carcinocinum": "Visión alterada por fatiga mental"
+    }
+  },
+  {
+    "id": 72,
+    "rubro": "CABEZA/SENSORIAL",
+    "pregunta": "¿Presenta problemas auditivos o tinnitus?",
+    "personalidades": {
+      "psora": "Hipoacusia progresiva lenta",
+      "psycosis": "Sensación de taponamiento",
+      "syphilis": "Sordera nocturna, tinnitus destructivo",
+      "tuberculinum": "Hipersensibilidad a ruidos",
+      "carcinocinum": "Tinnitus por tensión, estrés"
+    }
+  },
+  {
+    "id": 73,
+    "rubro": "CABEZA/SENSORIAL",
+    "pregunta": "¿Presenta alteraciones en olfato o gusto?",
+    "personalidades": {
+      "psora": "Disminución gradual olfato/gusto",
+      "psycosis": "Obsesión por olores específicos",
+      "syphilis": "Alucinaciones olfativas, putrefacción",
+      "tuberculinum": "Hipersensibilidad a olores",
+      "carcinocinum": "Múltiples intolerancias olfativas"
+    }
+  },
+  {
+    "id": 74,
+    "rubro": "CABEZA/SENSORIAL",
+    "pregunta": "¿Presenta epistaxis (sangrado nasal)?",
+    "personalidades": {
+      "psora": "Epistaxis ocasional leve",
+      "psycosis": "Sangrado abundante espeso",
+      "syphilis": "Epistaxis nocturnas recurrentes",
+      "tuberculinum": "Epistaxis frecuentes, fáciles",
+      "carcinocinum": "Epistaxis por tensión extrema"
+    }
+  },
+  {
+    "id": 75,
+    "rubro": "CABEZA/SENSORIAL",
+    "pregunta": "¿Presenta sensibilidad a luz o ruido?",
+    "personalidades": {
+      "psora": "Sensibilidad leve crónica",
+      "psycosis": "Intolerancia a estímulos específicos",
+      "syphilis": "Hipersensibilidad nocturna",
+      "tuberculinum": "Hipersensibilidad extrema variable",
+      "carcinocinum": "Sensibilidad por sobrecarga sensorial"
+    }
+  },
+  {
+    "id": 76,
+    "rubro": "CABEZA/SENSORIAL",
+    "pregunta": "¿Siente presión o congestión en la cabeza?",
+    "personalidades": {
+      "psora": "Pesadez frontal, sensación de banda",
+      "psycosis": "Congestión intensa, presión desde dentro",
+      "syphilis": "Presión con dolor penetrante nocturno",
+      "tuberculinum": "Congestión variable, mejora aire fresco",
+      "carcinocinum": "Presión por tensión mental extrema"
+    }
+  },
+  {
+    "id": 77,
+    "rubro": "GENERAL",
+    "pregunta": "¿Presenta fatiga o astenia persistente?",
+    "personalidades": {
+      "psora": "Cansancio crónico progresivo, agotamiento tras esfuerzo",
+      "psycosis": "Fatiga por congestión, pesadez corporal",
+      "syphilis": "Agotamiento nocturno, debilidad extrema al anochecer",
+      "tuberculinum": "Fatiga alternante, energía variable",
+      "carcinocinum": "Agotamiento por sobreesfuerzo, burnout físico mental"
+    }
+  },
+  {
+    "id": 78,
+    "rubro": "GENERAL",
+    "pregunta": "¿Tiene fiebre o escalofríos frecuentes?",
+    "personalidades": {
+      "psora": "Escalofríos sin fiebre",
+      "psycosis": "Fiebre con congestión",
+      "syphilis": "Fiebre nocturna recurrente",
+      "tuberculinum": "Fiebre vespertina característica, sudoración",
+      "carcinocinum": "Febrícula por estrés, sin causa aparente"
+    }
+  },
+  {
+    "id": 79,
+    "rubro": "GENERAL",
+    "pregunta": "¿Cómo es su sensibilidad al frío/calor?",
+    "personalidades": {
+      "psora": "Sensibilidad al frío, mejora con calor moderado",
+      "psycosis": "Empeoramiento con humedad, mejora con calor seco",
+      "syphilis": "Empeora de noche, sensible al frío intenso",
+      "tuberculinum": "Alternancia calor-frío, deseo de aire fresco",
+      "carcinocinum": "Hipersensibilidad a cambios, adaptación difícil"
+    }
+  },
+  {
+    "id": 80,
+    "rubro": "GENERAL",
+    "pregunta": "¿En qué horarios empeoran sus síntomas?",
+    "personalidades": {
+      "psora": "Empeoramiento matutino, mejoría gradual durante día",
+      "psycosis": "Síntomas constantes sin horario específico",
+      "syphilis": "Agravación marcada nocturna (post-medianoche)",
+      "tuberculinum": "Variabilidad horaria, sin patrón fijo",
+      "carcinocinum": "Empeoramiento nocturno por preocupación"
+    }
+  },
+  {
+    "id": 81,
+    "rubro": "GENERAL",
+    "pregunta": "¿Cómo afectan los cambios climáticos?",
+    "personalidades": {
+      "psora": "Empeora con humedad y tiempo nublado",
+      "psycosis": "Sensibilidad extrema a humedad, mejora tiempo seco",
+      "syphilis": "Empeora con tormentas, cambios bruscos",
+      "tuberculinum": "Deseo de cambio de clima, mejora montaña/mar",
+      "carcinocinum": "Hipersensibilidad a cambios atmosféricos"
+    }
+  },
+  {
+    "id": 82,
+    "rubro": "GENERAL",
+    "pregunta": "¿Presenta debilidad general o sensación de colapso?",
+    "personalidades": {
+      "psora": "Debilidad progresiva crónica, falta de vitalidad",
+      "psycosis": "Pesadez corporal, sensación de bloqueo",
+      "syphilis": "Debilidad extrema nocturna, colapso",
+      "tuberculinum": "Debilidad alternante, variable según actividad",
+      "carcinocinum": "Debilidad por agotamiento nervioso"
+    }
+  },
+  {
+    "id": 83,
+    "rubro": "GENERAL",
+    "pregunta": "¿Qué factores mejoran sus síntomas?",
+    "personalidades": {
+      "psora": "Reposo, calor moderado, soledad",
+      "psycosis": "Calor, presión, rutina fija",
+      "syphilis": "Movimiento lento, día claro",
+      "tuberculinum": "Aire fresco, cambio, movimiento",
+      "carcinocinum": "Apoyo emocional, validación"
+    }
+  },
+  {
+    "id": 84,
+    "rubro": "GENERAL",
+    "pregunta": "¿Qué factores empeoran sus síntomas?",
+    "personalidades": {
+      "psora": "Frío, humedad, supresión de síntomas",
+      "psycosis": "Humedad, contradicción, cambios",
+      "syphilis": "Noche, oscuridad, calor intenso",
+      "tuberculinum": "Encierro, monotonía, falta de cambio",
+      "carcinocinum": "Presión social, crítica, perfeccionismo"
+    }
+  },
+  {
+    "id": 85,
+    "rubro": "ANTECEDENTES",
+    "pregunta": "¿Tiene antecedentes familiares de cáncer?",
+    "personalidades": {
+      "psora": "Sin antecedentes relevantes",
+      "psycosis": "Antecedentes de tumores benignos",
+      "syphilis": "Antecedentes de tumores malignos",
+      "tuberculinum": "Antecedentes mixtos variables",
+      "carcinocinum": "Antecedentes directos fuertes de cáncer"
+    }
+  },
+  {
+    "id": 86,
+    "rubro": "ANTECEDENTES",
+    "pregunta": "¿Tiene antecedentes familiares de tuberculosis?",
+    "personalidades": {
+      "psora": "Sin antecedentes",
+      "psycosis": "Antecedentes lejanos",
+      "syphilis": "Sin relación específica",
+      "tuberculinum": "Antecedentes directos de tuberculosis",
+      "carcinocinum": "Posibles antecedentes mixtos"
+    }
+  },
+  {
+    "id": 87,
+    "rubro": "ANTECEDENTES",
+    "pregunta": "¿Tiene antecedentes de infecciones graves?",
+    "personalidades": {
+      "psora": "Infecciones recurrentes leves",
+      "psycosis": "Infecciones con supuración",
+      "syphilis": "Infecciones de transmisión sexual, graves",
+      "tuberculinum": "Infecciones respiratorias recurrentes",
+      "carcinocinum": "Infecciones con afectación inmune"
+    }
+  },
+  {
+    "id": 88,
+    "rubro": "ANTECEDENTES",
+    "pregunta": "¿Ha sufrido traumas físicos o emocionales importantes?",
+    "personalidades": {
+      "psora": "Trauma emocional leve crónico",
+      "psycosis": "Trauma con fijación mental",
+      "syphilis": "Trauma severo, abuso, violencia",
+      "tuberculinum": "Traumas múltiples, inestabilidad familiar",
+      "carcinocinum": "Trauma por exigencia extrema, perfeccionismo familiar"
+    }
+  },
+  {
+    "id": 89,
+    "rubro": "ANTECEDENTES",
+    "pregunta": "¿Ha tenido supresión de erupciones cutáneas?",
+    "personalidades": {
+      "psora": "Supresión de eczema o erupciones",
+      "psycosis": "Supresión de verrugas",
+      "syphilis": "Supresión de úlceras",
+      "tuberculinum": "Erupciones que aparecen y desaparecen",
+      "carcinocinum": "Supresión por tratamientos agresivos"
+    }
+  },
+  {
+    "id": 90,
+    "rubro": "ANTECEDENTES",
+    "pregunta": "¿Tiene antecedentes de enfermedades autoinmunes?",
+    "personalidades": {
+      "psora": "Sin antecedentes",
+      "psycosis": "Tendencia a procesos inflamatorios crónicos",
+      "syphilis": "Enfermedades degenerativas",
+      "tuberculinum": "Respuesta inmune variable",
+      "carcinocinum": "Antecedentes de enfermedades autoinmunes"
+    }
+  }
+]
